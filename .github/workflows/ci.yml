@@ -84,7 +84,7 @@ jobs:
           path: dist
       # 접근성, 검색 노출, 모범 사례 점수가 기준 아래로 떨어지면 실패한다. 기준은 lighthouserc.cjs에 있다.
       - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # 13.8.0
         with:
           configPath: ./lighthouserc.cjs
           uploadArtifacts: true
