@@ -63,7 +63,7 @@ jobs:
       # master: 배포 job이 받아서 쓸 Pages 아티팩트
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
 
@@ -84,7 +84,7 @@ jobs:
           path: dist
       # 접근성, 검색 노출, 모범 사례 점수가 기준 아래로 떨어지면 실패한다. 기준은 lighthouserc.cjs에 있다.
       - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        uses: treosh/lighthouse-ci-action@f7fbad214a576787230bb9581f4137bc3cbef008 # 13.9.0
         with:
           configPath: ./lighthouserc.cjs
           uploadArtifacts: true
